@@ -1,0 +1,19 @@
+# Java / Maven / Gradle
+target/
+build/
+*.class
+*.jar
+*.war
+
+# Environment & secrets
+.env
+*.local
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
